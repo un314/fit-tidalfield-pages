@@ -1,0 +1,411 @@
+{
+  "totalExercises": 57,
+  "availableCount": 50,
+  "missingCount": 7,
+  "videoFileCount": 11,
+  "available": [
+    {
+      "exerciseId": "db-bench",
+      "file": "demo-pose/pack-chest.mp4",
+      "poster": "demo-pose/db-bench.jpg",
+      "start": 0.0,
+      "end": 7.5,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-incline",
+      "file": "demo-pose/pack-chest.mp4",
+      "poster": "demo-pose/db-incline.jpg",
+      "start": 7.5,
+      "end": 12.5,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-fly",
+      "file": "demo-pose/pack-chest.mp4",
+      "poster": "demo-pose/db-fly.jpg",
+      "start": 12.5,
+      "end": 17.5,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-shoulder-press",
+      "file": "demo-pose/pack-shoulder.mp4",
+      "poster": "demo-pose/db-shoulder-press.jpg",
+      "start": 0.0,
+      "end": 4.5,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-lateral-raise",
+      "file": "demo-pose/pack-shoulder.mp4",
+      "poster": "demo-pose/db-lateral-raise.jpg",
+      "start": 4.5,
+      "end": 11.35,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-rear-delt-fly",
+      "file": "demo-pose/pack-shoulder.mp4",
+      "poster": "demo-pose/db-rear-delt-fly.jpg",
+      "start": 11.35,
+      "end": 15.85,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-row",
+      "file": "demo-pose/pack-back.mp4",
+      "poster": "demo-pose/db-row.jpg",
+      "start": 0.0,
+      "end": 6.5,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-curl",
+      "file": "demo-pose/pack-arms.mp4",
+      "poster": "demo-pose/db-curl.jpg",
+      "start": 0.0,
+      "end": 4.85,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-hammer-curl",
+      "file": "demo-pose/pack-arms.mp4",
+      "poster": "demo-pose/db-hammer-curl.jpg",
+      "start": 4.85,
+      "end": 9.85,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-wrist-curl",
+      "file": "demo-pose/pack-arms.mp4",
+      "poster": "demo-pose/db-wrist-curl.jpg",
+      "start": 9.85,
+      "end": 16.7,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-side-bend",
+      "file": "demo-pose/pack-core.mp4",
+      "poster": "demo-pose/db-side-bend.jpg",
+      "start": 0.0,
+      "end": 4.5,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-overhead-ext",
+      "file": "demo-pose/pack-arms.mp4",
+      "poster": "demo-pose/db-overhead-ext.jpg",
+      "start": 16.7,
+      "end": 21.05,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-goblet-squat",
+      "file": "demo-pose/pack-legs-a.mp4",
+      "poster": "demo-pose/db-goblet-squat.jpg",
+      "start": 0.0,
+      "end": 4.15,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-rdl",
+      "file": "demo-pose/pack-legs-b.mp4",
+      "poster": "demo-pose/db-rdl.jpg",
+      "start": 0.0,
+      "end": 9.35,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-lunge",
+      "file": "demo-pose/pack-legs-a.mp4",
+      "poster": "demo-pose/db-lunge.jpg",
+      "start": 4.15,
+      "end": 16.8,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-bulgarian",
+      "file": "demo-pose/pack-legs-a.mp4",
+      "poster": "demo-pose/db-bulgarian.jpg",
+      "start": 16.8,
+      "end": 22.3,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "db-calf-raise",
+      "file": "demo-pose/pack-legs-b.mp4",
+      "poster": "demo-pose/db-calf-raise.jpg",
+      "start": 38.2,
+      "end": 42.05,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bb-bench",
+      "file": "demo-pose/pack-chest.mp4",
+      "poster": "demo-pose/bb-bench.jpg",
+      "start": 17.5,
+      "end": 23.15,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bb-incline",
+      "file": "demo-pose/pack-chest.mp4",
+      "poster": "demo-pose/bb-incline.jpg",
+      "start": 23.15,
+      "end": 31.15,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "machine-fly",
+      "file": "demo-pose/pack-chest.mp4",
+      "poster": "demo-pose/machine-fly.jpg",
+      "start": 31.15,
+      "end": 35.5,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "cable-high-fly",
+      "file": "demo-pose/pack-chest.mp4",
+      "poster": "demo-pose/cable-high-fly.jpg",
+      "start": 35.5,
+      "end": 39.65,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "lat-pulldown",
+      "file": "demo-pose/pack-back.mp4",
+      "poster": "demo-pose/lat-pulldown.jpg",
+      "start": 6.5,
+      "end": 14.5,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bb-row",
+      "file": "demo-pose/bent-over-row.mp4",
+      "poster": "demo-pose/bent-over-row.jpg",
+      "source": "Wikimedia Commons · FitnessScape (CC BY 3.0)"
+    },
+    {
+      "exerciseId": "seated-row",
+      "file": "demo-pose/pack-back.mp4",
+      "poster": "demo-pose/seated-row.jpg",
+      "start": 14.5,
+      "end": 21.85,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "face-pull",
+      "file": "demo-pose/pack-back.mp4",
+      "poster": "demo-pose/face-pull.jpg",
+      "start": 21.85,
+      "end": 28.35,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "reverse-fly",
+      "file": "demo-pose/pack-back.mp4",
+      "poster": "demo-pose/reverse-fly.jpg",
+      "start": 28.35,
+      "end": 36.0,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "back-extension",
+      "file": "demo-pose/pack-back.mp4",
+      "poster": "demo-pose/back-extension.jpg",
+      "start": 36.0,
+      "end": 44.0,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bb-ohp",
+      "file": "demo-pose/shoulder-press.mp4",
+      "poster": "demo-pose/shoulder-press.jpg",
+      "source": "Wikimedia Commons · FitnessScape (CC BY 3.0)"
+    },
+    {
+      "exerciseId": "cable-pushdown",
+      "file": "demo-pose/pack-arms.mp4",
+      "poster": "demo-pose/cable-pushdown.jpg",
+      "start": 21.05,
+      "end": 28.7,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bb-curl",
+      "file": "demo-pose/pack-arms.mp4",
+      "poster": "demo-pose/bb-curl.jpg",
+      "start": 28.7,
+      "end": 36.7,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bb-wrist-curl",
+      "file": "demo-pose/pack-arms.mp4",
+      "poster": "demo-pose/bb-wrist-curl.jpg",
+      "start": 36.7,
+      "end": 44.7,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bb-squat",
+      "file": "demo-pose/squat.mp4",
+      "poster": "demo-pose/squat.jpg",
+      "source": "Wikimedia Commons · FitnessScape (CC BY 3.0)"
+    },
+    {
+      "exerciseId": "leg-press",
+      "file": "demo-pose/pack-legs-a.mp4",
+      "poster": "demo-pose/leg-press.jpg",
+      "start": 22.3,
+      "end": 30.3,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "leg-extension",
+      "file": "demo-pose/pack-legs-a.mp4",
+      "poster": "demo-pose/leg-extension.jpg",
+      "start": 30.3,
+      "end": 35.3,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "leg-curl",
+      "file": "demo-pose/pack-legs-b.mp4",
+      "poster": "demo-pose/leg-curl.jpg",
+      "start": 17.35,
+      "end": 24.7,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bb-rdl",
+      "file": "demo-pose/pack-legs-b.mp4",
+      "poster": "demo-pose/bb-rdl.jpg",
+      "start": 9.35,
+      "end": 17.35,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "hip-thrust",
+      "file": "demo-pose/pack-legs-b.mp4",
+      "poster": "demo-pose/hip-thrust.jpg",
+      "start": 24.7,
+      "end": 31.7,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "seated-calf",
+      "file": "demo-pose/pack-legs-b.mp4",
+      "poster": "demo-pose/seated-calf.jpg",
+      "start": 42.05,
+      "end": 47.55,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "cable-crunch",
+      "file": "demo-pose/pack-core.mp4",
+      "poster": "demo-pose/cable-crunch.jpg",
+      "start": 4.5,
+      "end": 11.15,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "cable-woodchop",
+      "file": "demo-pose/pack-core.mp4",
+      "poster": "demo-pose/cable-woodchop.jpg",
+      "start": 11.15,
+      "end": 19.15,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "dips",
+      "file": "demo-pose/pack-bodyweight.mp4",
+      "poster": "demo-pose/dips.jpg",
+      "start": 0.0,
+      "end": 7.65,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "pushup",
+      "file": "demo-pose/pack-bodyweight.mp4",
+      "poster": "demo-pose/pushup.jpg",
+      "start": 7.65,
+      "end": 14.3,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "chair-dips",
+      "file": "demo-pose/pack-bodyweight.mp4",
+      "poster": "demo-pose/chair-dips.jpg",
+      "start": 14.3,
+      "end": 18.65,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "pullup",
+      "file": "demo-pose/pack-back.mp4",
+      "poster": "demo-pose/pullup.jpg",
+      "start": 44.0,
+      "end": 49.85,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bw-squat",
+      "file": "demo-pose/pack-legs-a.mp4",
+      "poster": "demo-pose/bw-squat.jpg",
+      "start": 35.3,
+      "end": 39.65,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "glute-bridge",
+      "file": "demo-pose/pack-legs-b.mp4",
+      "poster": "demo-pose/glute-bridge.jpg",
+      "start": 31.7,
+      "end": 38.2,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "crunch",
+      "file": "demo-pose/pack-core.mp4",
+      "poster": "demo-pose/crunch.jpg",
+      "start": 19.15,
+      "end": 27.15,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "leg-raise",
+      "file": "demo-pose/pack-core.mp4",
+      "poster": "demo-pose/leg-raise.jpg",
+      "start": 27.15,
+      "end": 35.15,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "side-plank",
+      "file": "demo-pose/pack-core.mp4",
+      "poster": "demo-pose/side-plank.jpg",
+      "start": 35.15,
+      "end": 39.15,
+      "source": "workout-free-videos (CC0 1.0)"
+    },
+    {
+      "exerciseId": "bw-calf-raise",
+      "file": "demo-pose/pack-legs-b.mp4",
+      "poster": "demo-pose/bw-calf-raise.jpg",
+      "start": 47.55,
+      "end": 50.55,
+      "source": "workout-free-videos (CC0 1.0)"
+    }
+  ],
+  "missing": [
+    "db-incline-fly",
+    "db-decline-bench",
+    "db-russian-twist",
+    "bb-decline",
+    "incline-pushup",
+    "decline-pushup",
+    "dead-hang"
+  ]
+}
