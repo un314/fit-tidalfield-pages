@@ -1,4 +1,4 @@
-const CACHE = 'liftlog-v11';
+const CACHE = 'liftlog-v12';
 const CORE = [
   './',
   './manifest.webmanifest?v=4',
