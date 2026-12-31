@@ -17,14 +17,30 @@
         try {
           localStorage.setItem('fitfusion.ui.theme', 'light');
           document.documentElement.removeAttribute('data-theme');
+          var p = (location.pathname || '').replace(/\/+$/, '');
+          var m = new URLSearchParams(location.search || '').get('mode');
+          var portal = (p === '/station' || m === 'station')
+            ? 'station'
+            : (p === '/gym' || p === '/coach' || m === 'gym' || m === 'coach')
+              ? 'gym'
+              : (p === '/ops' || m === 'ops' || p === '/vision' || m === 'vision')
+                ? 'ops'
+                : 'consumer';
+          document.documentElement.dataset.portal = portal;
+          if (portal === 'consumer') {
+            localStorage.setItem('axipose.skin.v1', 'mono');
+            document.documentElement.dataset.skin = 'mono';
+          } else {
+            document.documentElement.removeAttribute('data-skin');
+          }
         } catch (e) {}
       })();
     </script>
     <style>html,body{background:#fff;margin:0;padding:0}.boot-splash{z-index:9999;padding:env(safe-area-inset-top) 24px env(safe-area-inset-bottom);box-sizing:border-box;background:#fff;flex-direction:column;justify-content:center;align-items:center;gap:16px;transition:opacity .32s cubic-bezier(.22,1,.36,1),visibility .32s;display:flex;position:fixed;inset:0}.boot-splash.is-leaving{opacity:0;visibility:hidden;pointer-events:none}.boot-splash-mark{background:0 0;border-radius:15px;justify-content:center;align-items:center;width:60px;height:60px;display:flex;box-shadow:0 14px 30px -14px #0b0d0f6b}.boot-splash-name{letter-spacing:-.025em;color:#0b0d0f;font-family:Inter,-apple-system,BlinkMacSystemFont,SF Pro Display,PingFang SC,HarmonyOS Sans SC,Noto Sans SC,sans-serif;font-size:20px;font-weight:700;line-height:1.2}.boot-splash-track{background:#eceef1;border-radius:999px;width:44px;height:3px;margin-top:2px;overflow:hidden}.boot-splash-bar{background:#0b0d0f;border-radius:999px;width:55%;height:100%;animation:1.05s cubic-bezier(.4,0,.2,1) infinite boot-splash-slide;display:block}@keyframes boot-splash-slide{0%{transform:translate(-110%)}to{transform:translate(200%)}}@media (prefers-reduced-motion:reduce){.boot-splash-bar{opacity:.35;width:100%;animation:none}}</style>
-    <script type="module" crossorigin src="/assets/index-Bwdllo_0.js"></script>
+    <script type="module" crossorigin src="/assets/index-BK-YG51c.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BLXQ4ufn.js">
     <link rel="modulepreload" crossorigin href="/assets/react-vendor-CZzIithV.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-C7dJcBVd.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-C9Ik-kvl.css">
   </head>
   <body>
     <div id="root">
