@@ -1,10 +1,10 @@
-const CACHE = 'liftlog-v12';
+const CACHE = 'liftlog-v13';
 const CORE = [
   './',
-  './manifest.webmanifest?v=4',
-  './favicon.svg?v=4',
-  './icons/icon-192.png?v=4',
-  './icons/icon-512.png?v=4',
+  './manifest.webmanifest?v=7',
+  './favicon.svg?v=7',
+  './icons/icon-192.png?v=7',
+  './icons/icon-512.png?v=7',
 ];
 
 self.addEventListener('install', (event) => {

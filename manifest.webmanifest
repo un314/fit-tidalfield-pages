@@ -1,17 +1,17 @@
 {
-  "name": "LiftLog · 健身恢复与训练平衡",
-  "short_name": "LiftLog",
-  "description": "LiftLog：看肌群恢复状态、快速记录训练、给出下次加重建议与练后营养参考，并提供 Banister 28 天状态预测与本地 AI 姿态防伤监测的轻量健身小工具。数据只存本地，无需登录。",
+  "name": "Axipose · 智能健身检测与训练恢复",
+  "short_name": "Axipose",
+  "description": "Axipose：看肌群恢复状态、快速记录训练、给出下次加重建议与练后营养参考，并提供 Banister 28 天状态预测与本地 AI 姿态检测提示。",
   "lang": "zh-CN",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#F5F9F8",
-  "theme_color": "#F5F9F8",
+  "background_color": "#FFFFFF",
+  "theme_color": "#F6F7F9",
   "icons": [
-    { "src": "./icons/icon-192.png?v=4", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "./icons/icon-512.png?v=4", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "./icons/maskable-512.png?v=4", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "./icons/icon-192.png?v=7", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png?v=7", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png?v=7", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
